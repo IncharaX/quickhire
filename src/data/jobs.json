@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "Zeta Labs",
+    "salary": "₹8,00,000 / yr",
+    "type": "Full-Time",
+    "location": "Remote",
+    "tags": ["Remote", "Full-Time"],
+    "description": "We're looking for a passionate Frontend Developer to join our growing product team. You'll build responsive user interfaces using React and collaborate closely with designers and backend engineers.",
+    "responsibilities": ["Build and maintain React components", "Collaborate with UI/UX designers", "Write clean, testable code", "Optimize applications for speed"],
+    "requirements": ["1+ year of React experience", "Solid understanding of HTML, CSS, JavaScript", "Familiarity with REST APIs", "Good communication skills"]
+  },
+  {
+    "id": 2,
+    "title": "UI/UX Designer",
+    "company": "Pixel & Co.",
+    "salary": "₹6,50,000 / yr",
+    "type": "Full-Time",
+    "location": "Bangalore",
+    "tags": ["Full-Time"],
+    "description": "Pixel & Co. is hiring a creative UI/UX Designer to craft delightful digital experiences. You'll own the design process from wireframes to high-fidelity prototypes.",
+    "responsibilities": ["Create wireframes and prototypes in Figma", "Conduct user research and usability tests", "Define design systems and component libraries", "Work closely with the engineering team"],
+    "requirements": ["Portfolio showcasing UI/UX work", "Proficiency in Figma or similar tools", "Understanding of accessibility standards", "Attention to detail"]
+  },
+  {
+    "id": 3,
+    "title": "Backend Developer",
+    "company": "CloudNine Tech",
+    "salary": "₹10,00,000 / yr",
+    "type": "Full-Time",
+    "location": "Remote",
+    "tags": ["Remote", "Full-Time"],
+    "description": "CloudNine Tech is looking for a Backend Developer skilled in Node.js to build scalable APIs and services. You'll work on high-traffic systems serving millions of users.",
+    "responsibilities": ["Design and build RESTful APIs", "Manage databases (SQL & NoSQL)", "Write unit and integration tests", "Participate in code reviews"],
+    "requirements": ["Strong knowledge of Node.js / Express", "Experience with MongoDB or PostgreSQL", "Understanding of system design basics", "Problem-solving mindset"]
+  },
+  {
+    "id": 4,
+    "title": "Data Analyst Intern",
+    "company": "Insight Corp",
+    "salary": "₹25,000 / mo",
+    "type": "Remote",
+    "location": "Remote",
+    "tags": ["Remote"],
+    "description": "Insight Corp is offering a remote internship for aspiring Data Analysts. You'll work with real business data, build dashboards, and help drive data-informed decisions.",
+    "responsibilities": ["Collect and clean datasets", "Build reports and dashboards in Excel / Power BI", "Support the data science team", "Present findings to stakeholders"],
+    "requirements": ["Basic knowledge of Excel or Google Sheets", "Familiarity with SQL is a plus", "Strong analytical thinking", "Currently pursuing a degree in any field"]
+  },
+  {
+    "id": 5,
+    "title": "Product Manager",
+    "company": "Launchpad Inc.",
+    "salary": "₹14,00,000 / yr",
+    "type": "Full-Time",
+    "location": "Mumbai",
+    "tags": ["Full-Time"],
+    "description": "Launchpad Inc. is searching for a driven Product Manager to lead product strategy and roadmap. You'll be the bridge between business goals, user needs, and engineering execution.",
+    "responsibilities": ["Define product vision and roadmap", "Write detailed product requirement documents", "Work cross-functionally with design, engineering, and sales", "Track and analyze product metrics"],
+    "requirements": ["1–3 years of product or project management experience", "Strong written and verbal communication", "Ability to prioritize and manage multiple workstreams", "Familiarity with Agile / Scrum methodologies"]
+  },
+  {
+    "id": 6,
+    "title": "DevOps Engineer",
+    "company": "Buildfast Systems",
+    "salary": "₹12,00,000 / yr",
+    "type": "Remote",
+    "location": "Remote",
+    "tags": ["Remote"],
+    "description": "Buildfast Systems needs a DevOps Engineer to manage CI/CD pipelines, cloud infrastructure, and deployment workflows. You'll ensure our systems stay fast, reliable, and secure.",
+    "responsibilities": ["Maintain CI/CD pipelines using GitHub Actions", "Manage AWS / GCP cloud infrastructure", "Monitor system performance and uptime", "Automate repetitive operational tasks"],
+    "requirements": ["Experience with Docker and Kubernetes", "Familiarity with cloud platforms (AWS, GCP, or Azure)", "Scripting skills in Bash or Python", "Understanding of networking basics"]
+  },
+  {"id":7,"title":"React Native Developer","company":"AppCraft Studios","salary":"₹9,00,000 / yr","type":"Full-Time","location":"Remote","tags":["Remote","Full-Time"],"description":"AppCraft Studios is looking for a React Native Developer to build cross-platform mobile applications for iOS and Android. You'll work in a fast-paced startup environment shipping features weekly.","responsibilities":["Build and ship mobile apps using React Native","Work with REST APIs and GraphQL","Write clean, maintainable code","Collaborate with the design and QA teams"],"requirements":["Familiarity with React Native or React","Understanding of mobile UI principles","Experience with Git","Self-motivated and able to work remotely"]},
+  {"id":8,"title":"Machine Learning Intern","company":"NeuralBit AI","salary":"₹30,000 / mo","type":"Remote","location":"Remote","tags":["Remote"],"description":"NeuralBit AI is offering an exciting ML internship where you'll work on real-world AI problems alongside experienced researchers. You'll get hands-on experience with model training, data pipelines, and evaluation.","responsibilities":["Assist in training and fine-tuning ML models","Clean and preprocess datasets","Write Python scripts for data pipelines","Document experiments and results"],"requirements":["Basic knowledge of Python","Familiarity with NumPy, Pandas, or scikit-learn","Interest in machine learning and AI","Currently enrolled in a CS or related degree"]},
+  {"id":9,"title":"Graphic Designer","company":"Inkwell Creative","salary":"₹5,00,000 / yr","type":"Full-Time","location":"Bangalore","tags":["Full-Time"],"description":"Inkwell Creative is a boutique design agency hiring a Graphic Designer to create stunning visuals for brands across print and digital. You'll work on everything from social media creatives to full brand identity projects.","responsibilities":["Design social media graphics, banners, and posters","Develop brand identity materials","Collaborate with clients to understand briefs","Ensure designs are delivered on time"],"requirements":["Proficiency in Adobe Photoshop and Illustrator","Strong portfolio of graphic design work","Eye for typography and color","Ability to handle multiple projects simultaneously"]},
+  {"id":10,"title":"QA Engineer","company":"BugZero Inc.","salary":"₹7,50,000 / yr","type":"Full-Time","location":"Hyderabad","tags":["Full-Time"],"description":"BugZero Inc. is hiring a QA Engineer to ensure the quality and reliability of our software products. You'll design test plans, find bugs before users do, and work closely with developers to ship polished releases.","responsibilities":["Write and execute manual and automated test cases","Log and track bugs using Jira","Collaborate with developers during sprint cycles","Maintain and improve test documentation"],"requirements":["Understanding of software testing lifecycle","Familiarity with any testing tool (Selenium, Postman, etc.)","Attention to detail","Good written communication skills"]},
+  {"id":11,"title":"Content Writer","company":"WordSmith Media","salary":"₹4,50,000 / yr","type":"Remote","location":"Remote","tags":["Remote"],"description":"WordSmith Media is looking for a talented Content Writer to produce engaging blogs, articles, and web copy for a variety of clients in tech, finance, and lifestyle. This is a fully remote role with flexible hours.","responsibilities":["Write SEO-optimized blog posts and articles","Research topics thoroughly before writing","Edit and proofread content before submission","Meet deadlines consistently"],"requirements":["Strong command of written English","Ability to adapt tone for different brands","Basic understanding of SEO is a plus","A portfolio of writing samples"]},
+  {"id":12,"title":"Cybersecurity Analyst","company":"ShieldNet Technologies","salary":"₹11,00,000 / yr","type":"Full-Time","location":"Remote","tags":["Remote","Full-Time"],"description":"ShieldNet Technologies is hiring a Cybersecurity Analyst to monitor, detect, and respond to security threats across our infrastructure. You'll play a key role in keeping our systems and client data safe.","responsibilities":["Monitor systems for security breaches","Conduct vulnerability assessments","Respond to and investigate security incidents","Maintain security documentation and reports"],"requirements":["Basic understanding of networking and security protocols","Familiarity with tools like Wireshark or Nmap","Interest in ethical hacking or cybersecurity","Any security certification (CEH, CompTIA Security+) is a plus"]}
+  
+]
